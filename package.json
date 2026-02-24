@@ -1,0 +1,18 @@
+{
+  "name": "tiktok-video-downloader",
+  "version": "1.0.0",
+  "description": "Watermark-free TikTok video downloader — streams via yt-dlp, no disk writes.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "express-rate-limit": "^7.1.5",
+    "node-fetch": "^2.7.0",
+    "yt-dlp-exec": "^1.0.2"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
